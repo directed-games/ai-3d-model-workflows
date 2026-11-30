@@ -5,5 +5,5 @@
   "finish": "tools/blender_finish.py",
   "cleanup": "tools/blender_retopo.py",
   "inspect": "tools/blender_inspect.py",
-  "setup": "https://github.com/idnn-productions/comfy-ui-model-workflows/blob/main/SETUP.md"
+  "setup": "https://github.com/directed-games/comfy-ui-model-workflows/blob/main/SETUP.md"
 }
