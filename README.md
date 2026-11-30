@@ -134,7 +134,7 @@ repository does not include UltraShape's code or weights. No licence has been ch
 
 ## Use from the NFGames Map Editor
 
-The [NFGames Map Editor](https://github.com/idnn-productions/NFGames-Map-Editor)'s **New model** screen runs this
+The [NFGames Map Editor](https://github.com/directed-games/NFGames-Map-Editor)'s **New model** screen runs this
 pipeline as its third step: it sends the approved views to your ComfyUI, waits, and finishes the result in Blender.
 
 1. Set up ComfyUI as in [SETUP.md](SETUP.md), and install [Blender](https://www.blender.org/download/).
