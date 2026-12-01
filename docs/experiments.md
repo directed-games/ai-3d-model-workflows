@@ -44,7 +44,7 @@ The repository does not say how its splat was made.
 and look at it in Spark's viewer. No collider, no editor work. That tells us whether the look is worth the rest.
 
 **If the look holds, next:** a rough collider and navmesh for it, one of our generated models standing in it lit
-by a probe grid, then how a map in the NFGames Map Editor would refer to a splat backdrop.
+by a probe grid, then how a map in Workbench would refer to a splat backdrop.
 
 ## 2. Smaller open questions from the mesh pipeline
 

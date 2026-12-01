@@ -6,8 +6,7 @@
 Steps: copy the views into ComfyUI's input folder, queue the six-view workflow on the running ComfyUI and wait,
 optionally clean the mesh up into quads (--quads, tools/blender_retopo.py with AutoRemesher), run the Blender fix
 pass on the result (real-world scale, pivot, compressed textures), and write
-<out>/<name>.glb with <out>/<name>.refs/ holding the reference images, which is the layout the NFGames Map
-Editor's model viewer shows.
+<out>/<name>.glb with <out>/<name>.refs/ holding the reference images, which is the layout Workbench's model viewer shows.
 
 Nothing here judges the result. Look at it (tools/blender_inspect.py renders it) before showing it to anyone.
 """

@@ -52,7 +52,7 @@ API_TITLES = {"in_front_image": "image", "in_left_image": "image", "in_back_imag
 
 
 def check_pipeline():
-    """pipeline.json (what the NFGames Map Editor reads): it parses, the files it names are here, and the API
+    """pipeline.json (what Workbench reads): it parses, the files it names are here, and the API
     workflow has every input and output the editor sets, by node title."""
     errors = []
     try:

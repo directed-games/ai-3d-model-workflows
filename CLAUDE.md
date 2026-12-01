@@ -1,7 +1,7 @@
 # comfy-ui-model-workflows: notes for Claude
 
 ComfyUI workflows and Blender scripts that turn reference views into a textured 3D asset. The README says how to use
-them; `SETUP.md` says what to install. The NFGames Map Editor reads `pipeline.json` here and runs what it names.
+them; `SETUP.md` says what to install. Workbench reads `pipeline.json` here and runs what it names.
 
 ## Working here
 

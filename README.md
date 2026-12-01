@@ -9,6 +9,11 @@ with base colour, metallic, roughness, ambient occlusion and a normal map.
 > view sees (top, bottom) keep the generated texture, whose colours drift. Measurements and open issues are
 > in [SETUP.md](SETUP.md).
 
+**Works with [Workbench](https://github.com/directed-games/Workbench).** Workbench's **New model** screen runs this
+pipeline for you: it sends your approved reference views to your ComfyUI, finishes the result in Blender, and
+shows the model with its references in the model viewer. See [Use from Workbench](#use-from-workbench). The
+workflows also run on their own, from the ComfyUI canvas or the command line.
+
 Background: [docs/research.md](docs/research.md) (what the models need and what is unproven) and
 [docs/plan.md](docs/plan.md) (the design and why).
 
@@ -35,7 +40,7 @@ It takes a folder of reference views (`front`, `left`, `back`, `right`, optional
 runs the six-view workflow on the running ComfyUI, then puts the result through the **fix pass** in Blender
 (`tools/blender_finish.py`: real-world scale, pivot, small disconnected pieces removed, compressed textures) and
 writes `<name>.glb` with a `<name>.refs/` folder of the reference images beside it. That is the layout the
-NFGames Map Editor's model viewer shows, references included.
+Workbench's model viewer shows, references included.
 
 The intent: a generated model goes through the fix pass, and is looked at (`tools/blender_inspect.py` prints
 measurements, and renders eight fixed views unless `--no-render`), before a person is asked to review it.
@@ -132,9 +137,9 @@ Each model has its own licence; check before commercial use. Pixal3D and TRELLIS
 is under the Tencent Hunyuan 3D 2.1 Community License**, which excludes the EU, the UK and South Korea. This
 repository does not include UltraShape's code or weights. No licence has been chosen for this repository yet.
 
-## Use from the NFGames Map Editor
+## Use from Workbench
 
-The [NFGames Map Editor](https://github.com/directed-games/NFGames-Map-Editor)'s **New model** screen runs this
+[Workbench](https://github.com/directed-games/Workbench)'s **New model** screen runs this
 pipeline as its third step: it sends the approved views to your ComfyUI, waits, and finishes the result in Blender.
 
 1. Set up ComfyUI as in [SETUP.md](SETUP.md), and install [Blender](https://www.blender.org/download/).
