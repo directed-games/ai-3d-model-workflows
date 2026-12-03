@@ -1,4 +1,4 @@
-# comfy-ui-model-workflows
+# ai-3d-model-workflows
 
 ComfyUI workflows that turn reference images of one subject into a textured 3D asset: Pixal3D or TRELLIS.2
 generates the mesh and its PBR colours, UltraShape 1.0 refines the geometry, and the result is baked to a GLB
