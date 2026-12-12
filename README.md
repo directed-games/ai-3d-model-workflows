@@ -1,5 +1,7 @@
 # ai-3d-model-workflows
 
+> **Moved & archived:** This repository has been merged (with full commit history) into **[directed-games/comfy-ui-ai-video-3d-workflows](https://github.com/directed-games/comfy-ui-ai-video-3d-workflows)** alongside the video and Ideogram 4.6 Dev image workflows. Use that repository for all new installs, Workbench (`pipeline.json`), and updates.
+
 ComfyUI workflows that turn reference images of one subject into a textured 3D asset: Pixal3D or TRELLIS.2
 generates the mesh and its PBR colours, UltraShape 1.0 refines the geometry, and the result is baked to a GLB
 with base colour, metallic, roughness, ambient occlusion and a normal map.
